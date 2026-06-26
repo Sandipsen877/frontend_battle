@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #114C5A;
+  --bg-secondary: #172B36;
+
+  --accent-primary: #FFC801;
+  --accent-secondary: #FF9932;
+
+  --surface: #F1F6F4;
+  --surface-soft: #D9E8E2;
+}
+
+body {
+  background: #172B36;
+  font-family: "Inter", sans-serif;
+}
+
+
+.font-mono {
+  font-family: "JetBrains Mono", monospace;
+}
